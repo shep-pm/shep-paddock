@@ -49,7 +49,7 @@ jobs:
 
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
 
-      - uses: release-plz/action@66b324fd6c72d05d2a08568492ecdd62bfb8a62b # v0.5.148
+      - uses: release-plz/action@9e6a522cd311cdbedafbbb111a9aa82d2f97f90b # v0.5.149
         id: release
         with:
           command: release
@@ -71,7 +71,7 @@ jobs:
       actions: read
     # Pinned by commit: it runs with this job's write access and the index
     # token. Move the sha when you choose to.
-    uses: shep-pm/shep/.github/workflows/dog-release.yml@89952a434c44a0842b9f957f7173714beafa1fe9
+    uses: shep-pm/shep/.github/workflows/dog-release.yml@f909c16cf80656e6d80e7166b861c9c8f7b37a25
     with:
       package: shep-paddock
       tag: ${{ needs.release-plz-release.outputs.tag }}
